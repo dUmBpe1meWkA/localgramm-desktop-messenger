@@ -6,7 +6,7 @@ LocalGramm is a desktop messenger prototype built with a React/Vite frontend, a 
 
 The repository is a source-only public version. Runtime data, uploaded media, local SQLite databases, Python virtual environments, and Tauri/Rust build output are intentionally excluded.
 
-Portfolio: [lu3x.duckdns.org](https://lu3x.duckdns.org/)
+Portfolio: [portfolio.lu3x.space](https://portfolio.lu3x.space/)
 
 ## What is included
 
